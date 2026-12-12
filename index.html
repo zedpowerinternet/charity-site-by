@@ -3,82 +3,104 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hope Foundation | Charity</title>
+    <title>Hope Foundation Uganda | Empowering Communities</title>
+    <!-- Using Tailwind CSS for professional styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
     <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-            background-color: #f4f7f6;
-            color: #333;
-        }
-        header {
-            background-color: #2c3e50;
-            color: white;
-            text-align: center;
-            padding: 20px;
-        }
-        .hero {
-            background-color: #3498db;
-            color: white;
-            text-align: center;
-            padding: 60px 20px;
-        }
-        .hero h1 {
-            margin: 0 0 15px 0;
-            font-size: 2.5em;
-        }
-        .hero p {
-            font-size: 1.2em;
-            margin-bottom: 30px;
-        }
-        .btn {
-            background-color: #e74c3c;
-            color: white;
-            padding: 15px 30px;
-            text-decoration: none;
-            font-size: 1.2em;
-            border-radius: 5px;
-            font-weight: bold;
-        }
-        .container {
-            max-width: 800px;
-            margin: 40px auto;
-            padding: 0 20px;
-            text-align: center;
-        }
-        .footer {
-            text-align: center;
-            padding: 20px;
-            background-color: #2c3e50;
-            color: white;
-            margin-top: 40px;
+        .hero-bg {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?q=80&w=2070&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
         }
     </style>
 </head>
-<body>
+<body class="bg-gray-50 text-gray-800 font-sans antialiased">
 
-    <header>
-        <h2>Hope Foundation Uganda</h2>
+    <!-- Navigation Bar -->
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <span class="text-2xl font-bold text-blue-700">Hope Foundation</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-gray-600 hover:text-blue-600 font-medium">Home</a>
+                    <a href="#about" class="text-gray-600 hover:text-blue-600 font-medium">About Us</a>
+                    <a href="#programs" class="text-gray-600 hover:text-blue-600 font-medium">Programs</a>
+                    <a href="#donate" class="bg-blue-600 text-white px-5 py-2 rounded-full font-medium hover:bg-blue-700 transition">Donate</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero-bg text-white py-32 px-4 text-center">
+        <div class="max-w-3xl mx-auto">
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-6 leading-tight">Empowering Communities in Uganda</h1>
+            <p class="text-lg md:text-xl mb-10 text-gray-200">Your support helps us provide education, healthcare, and sustainable development to those who need it most.</p>
+            <a href="#donate" class="bg-orange-500 hover:bg-orange-600 text-white text-lg font-bold py-4 px-10 rounded-full shadow-lg transition transform hover:-translate-y-1 inline-block">Donate Now</a>
+        </div>
     </header>
 
-    <div class="hero">
-        <h1>Make a Difference Today</h1>
-        <p>Your donation helps us build a better future for our community.</p>
-        <a href="#donate" class="btn">Donate Now</a>
-    </div>
+    <!-- About Section -->
+    <section id="about" class="py-20 px-4 max-w-5xl mx-auto text-center">
+        <h2 class="text-3xl font-bold text-gray-900 mb-6">Who We Are</h2>
+        <p class="text-lg text-gray-600 leading-relaxed">
+            We are a registered non-profit organization dedicated to transforming lives in Uganda. Through community-driven initiatives, we focus on breaking the cycle of poverty by providing access to quality education, essential healthcare, and clean water.
+        </p>
+    </section>
 
-    <div class="container">
-        <h2>About Us</h2>
-        <p>We are a registered charity organization dedicated to improving lives through education, healthcare, and community development.</p>
-        
-        <h2 id="donate">Support Our Cause</h2>
-        <p>Every contribution counts. Whether you give via Mobile Money or Card, you are making a real impact.</p>
-    </div>
+    <!-- Programs Section -->
+    <section id="programs" class="py-20 bg-white px-4">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold text-center text-gray-900 mb-12">Our Core Programs</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="bg-gray-50 p-8 rounded-xl shadow-sm border border-gray-100 hover:shadow-md transition">
+                    <div class="text-blue-600 text-4xl mb-4">📚</div>
+                    <h3 class="text-xl font-bold mb-3">Education</h3>
+                    <p class="text-gray-600">Building schools, providing scholastic materials, and sponsoring underprivileged children to ensure a brighter future.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="bg-gray-50 p-8 rounded-xl shadow-sm border border-gray-100 hover:shadow-md transition">
+                    <div class="text-blue-600 text-4xl mb-4">🏥</div>
+                    <h3 class="text-xl font-bold mb-3">Healthcare</h3>
+                    <p class="text-gray-600">Organizing medical camps, providing essential medicines, and promoting health awareness in rural communities.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="bg-gray-50 p-8 rounded-xl shadow-sm border border-gray-100 hover:shadow-md transition">
+                    <div class="text-blue-600 text-4xl mb-4">💧</div>
+                    <h3 class="text-xl font-bold mb-3">Clean Water</h3>
+                    <p class="text-gray-600">Drilling boreholes and establishing sustainable water sources to reduce waterborne diseases and save lives.</p>
+                </div>
+            </div>
+        </div>
+    </section>
 
-    <div class="footer">
-        &copy; 2024 Hope Foundation. All rights reserved.
-    </div>
+    <!-- Donate Section -->
+    <section id="donate" class="py-24 bg-blue-700 text-white px-4 text-center">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">Make a Difference Today</h2>
+            <p class="text-lg text-blue-100 mb-10">Every contribution counts. Whether you give via Mobile Money or Card, you are changing lives.</p>
+            
+            <!-- YOUR SWAPP LINK WILL GO HERE -->
+            <a href="YOUR_SWAPP_LINK_HERE" target="_blank" class="bg-white text-blue-700 text-xl font-bold py-4 px-12 rounded-full shadow-lg hover:bg-gray-100 transition inline-block">
+                Donate via Mobile Money / Card
+            </a>
+            <p class="mt-4 text-sm text-blue-200">Secure payment powered by SwApp</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-12 text-center px-4">
+        <div class="max-w-4xl mx-auto">
+            <h3 class="text-white text-xl font-bold mb-4">Hope Foundation Uganda</h3>
+            <p class="mb-6">Kampala, Uganda | info@hopefoundation.org | +256 XXX XXX XXX</p>
+            <div class="border-t border-gray-800 pt-6">
+                <p>&copy; 2024 Hope Foundation. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
 
 </body>
 </html>
